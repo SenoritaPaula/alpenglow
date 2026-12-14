@@ -1,0 +1,28 @@
+Alpenglow worldwide resort catalog
+
+WorldResorts.json is a derivative database under the Open Database License (ODbL) 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Adapted from the SnowGuide resort table published 2026-11-02, based on the
+OpenSkiData snapshot of 2026-10-31T00:58:20.181Z.
+https://snowguide.com/data
+
+Data from OpenSkiData / OpenSkiMap.org, © OpenStreetMap contributors (ODbL),
+Skimap.org, Who's On First, © Mapterhorn.
+https://www.openskidata.org/#license
+https://www.openstreetmap.org/copyright
+https://skimap.org/
+https://whosonfirst.org/
+https://mapterhorn.com/
+
+Time zone assignments use Timezone Boundary Builder 2026f data (ODbL 1.0).
+https://github.com/evansiroky/timezone-boundary-builder/releases/tag/2026f
+
+Catalog selection uses Wikidata structured data (CC0) alongside the
+infrastructure fields in the SnowGuide snapshot.
+https://www.wikidata.org/wiki/Wikidata:Licensing
+
+The catalog uses resort identity, names, country, region and coordinates.
+Alpenglow selects stable bundled IDs, removes overlaps with the original
+catalog, and adds IANA time zone identifiers. The downloadable JSON is the
+same worldwide catalog file bundled in the application.
